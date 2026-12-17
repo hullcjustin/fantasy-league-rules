@@ -70,6 +70,25 @@ The 10 highest scores by any team in a single week, across all three seasons.
 </ol>
 </figure>
 
+## Lowest single-week scores
+
+The 10 lowest scores by any team in a single week, across all three seasons. The lowest is first.
+
+<figure class="cp-rank cp-rank--low cp-rank--wide">
+<ol>
+<li title="Taylor Trash, Week 3, 2024: 53.3 points"><span class="cp-rank__n">1</span><span class="cp-rank__team">Taylor Trash<small>Week 3, 2024</small></span><span class="cp-rank__bar"><i style="width:25.8%"></i><b>53.3</b></span></li>
+<li title="Watson, We Have A Problem, Week 13, 2026: 61.4 points"><span class="cp-rank__n">2</span><span class="cp-rank__team">Watson, We Have A Problem<small>Week 13, 2026</small></span><span class="cp-rank__bar"><i style="width:29.7%"></i><b>61.4</b></span></li>
+<li title="PJ 3000, Week 3, 2024: 63.6 points"><span class="cp-rank__n">3</span><span class="cp-rank__team">PJ 3000<small>Week 3, 2024</small></span><span class="cp-rank__bar"><i style="width:30.7%"></i><b>63.6</b></span></li>
+<li title="#2 A-hole, Week 6, 2026: 75.9 points"><span class="cp-rank__n">4</span><span class="cp-rank__team">#2 A-hole<small>Week 6, 2026</small></span><span class="cp-rank__bar"><i style="width:36.7%"></i><b>75.9</b></span></li>
+<li title="Now Here's a Guy, Week 2, 2026: 76.1 points"><span class="cp-rank__n">5</span><span class="cp-rank__team">Now Here's a Guy<small>Week 2, 2026</small></span><span class="cp-rank__bar"><i style="width:36.8%"></i><b>76.1</b></span></li>
+<li title="Taylor Trash, Week 8, 2026: 76.9 points"><span class="cp-rank__n">6</span><span class="cp-rank__team">Taylor Trash<small>Week 8, 2026</small></span><span class="cp-rank__bar"><i style="width:37.2%"></i><b>76.9</b></span></li>
+<li title="Now Here's a Guy, Week 12, 2024: 77.9 points"><span class="cp-rank__n">7</span><span class="cp-rank__team">Now Here's a Guy<small>Week 12, 2024</small></span><span class="cp-rank__bar"><i style="width:37.7%"></i><b>77.9</b></span></li>
+<li title="#2 A-hole, Week 3, 2024: 80.0 points"><span class="cp-rank__n">8</span><span class="cp-rank__team">#2 A-hole<small>Week 3, 2024</small></span><span class="cp-rank__bar"><i style="width:38.7%"></i><b>80.0</b></span></li>
+<li title="Now Here's a Guy, Week 6, 2025: 81.0 points"><span class="cp-rank__n">9</span><span class="cp-rank__team">Now Here's a Guy<small>Week 6, 2025</small></span><span class="cp-rank__bar"><i style="width:39.1%"></i><b>81.0</b></span></li>
+<li title="Hallin Gibblets, Week 7, 2026: 81.6 points"><span class="cp-rank__n">10</span><span class="cp-rank__team">Hallin Gibblets<small>Week 7, 2026</small></span><span class="cp-rank__bar"><i style="width:39.4%"></i><b>81.6</b></span></li>
+</ol>
+</figure>
+
 ## Lowest score each week
 
 === "2026"
