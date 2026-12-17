@@ -169,6 +169,9 @@
   .cp-cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .cp-feed { grid-column: 1 / -1; order: -1; }
 }
+/* No repository link, so don't hold space for it */
+.md-header__source { display: none; }
+
 /* Phones */
 @media (max-width: 44.9375em) {
   .md-typeset { font-size: .85rem; }
@@ -180,11 +183,6 @@
   .md-typeset .admonition { font-size: .8rem; }
   /* All-time standings: drop points for and against so the table fits */
   .md-typeset table:not([class]) :is(th, td):is(:nth-child(5):nth-last-child(3), :nth-child(6):nth-last-child(2)) { display: none; }
-  /* Move the edit button up into the banner, out of the way of the text */
-  .md-content { position: relative; }
-  .md-content__inner > :has(> .md-content__button), .md-content__inner > .md-content__button { position: absolute; float: none; top: -4.1rem; right: .8rem; margin: 0; }
-  .md-content__inner .md-content__button { background: #ffffff26; }
-  .md-content__inner .md-content__button, .md-content__inner .md-content__button svg { color: #fff; }
   .md-typeset .cp-wide { display: none; }
   .md-main__inner { margin-top: .4rem; }
 

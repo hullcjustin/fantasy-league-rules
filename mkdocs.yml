@@ -1,9 +1,6 @@
 site_name: Contenders & Pretenders
 site_description: Rules, scoring, and history for the Contenders & Pretenders fantasy football league
 site_url: https://hullcjustin.github.io/fantasy-league-rules/
-repo_url: https://github.com/hullcjustin/fantasy-league-rules
-repo_name: hullcjustin/fantasy-league-rules
-edit_uri: edit/main/docs/
 
 theme:
   name: material
@@ -36,7 +33,6 @@ theme:
     - navigation.footer
     - search.suggest
     - search.highlight
-    - content.action.edit
     - content.tabs.link
 
 extra_css:
