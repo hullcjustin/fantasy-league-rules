@@ -199,6 +199,8 @@
 .cp-rank__n { text-align: right; color: var(--md-default-fg-color--light); font-variant-numeric: tabular-nums; }
 .cp-rank__bar { display: flex; align-items: center; gap: .4rem; padding-right: 1.4rem; }
 .cp-rank__bar i { flex: none; height: .8rem; border-radius: 0 4px 4px 0; background: var(--bar); }
+.cp-rank__team small { display: block; opacity: .75; }
+.cp-rank--wide .cp-rank__bar { padding-right: 2.4rem; }
 .cp-rank--high { --bar: #1c7ed6; }
 .cp-rank--low { --bar: #d9620a; }
 

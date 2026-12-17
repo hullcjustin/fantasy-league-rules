@@ -51,6 +51,25 @@ Total weekly highs and lows since 2024, ranked from most to fewest. Tied teams s
 Not every team has played all three seasons. Watson, We Have A Problem and The Pittsy Party started in 2026, and Your Chief Concern and Renema played in 2024 and 2025.
 { .cp-note }
 
+## Highest single-week scores
+
+The 10 highest scores by any team in a single week, across all three seasons.
+
+<figure class="cp-rank cp-rank--high cp-rank--wide">
+<ol>
+<li title="Your Chief Concern, Week 7, 2025: 206.9 points"><span class="cp-rank__n">1</span><span class="cp-rank__team">Your Chief Concern<small>Week 7, 2025</small></span><span class="cp-rank__bar"><i style="width:100.0%"></i><b>206.9</b></span></li>
+<li title="Hallin Gibblets, Week 10, 2026: 203.5 points"><span class="cp-rank__n">2</span><span class="cp-rank__team">Hallin Gibblets<small>Week 10, 2026</small></span><span class="cp-rank__bar"><i style="width:98.4%"></i><b>203.5</b></span></li>
+<li title="The Jerry-Go-Round, Week 10, 2026: 192.5 points"><span class="cp-rank__n">3</span><span class="cp-rank__team">The Jerry-Go-Round<small>Week 10, 2026</small></span><span class="cp-rank__bar"><i style="width:93.0%"></i><b>192.5</b></span></li>
+<li title="The Jerry-Go-Round, Week 10, 2024: 191.0 points"><span class="cp-rank__n">4</span><span class="cp-rank__team">The Jerry-Go-Round<small>Week 10, 2024</small></span><span class="cp-rank__bar"><i style="width:92.3%"></i><b>191.0</b></span></li>
+<li title="Your Chief Concern, Week 5, 2025: 189.8 points"><span class="cp-rank__n">5</span><span class="cp-rank__team">Your Chief Concern<small>Week 5, 2025</small></span><span class="cp-rank__bar"><i style="width:91.7%"></i><b>189.8</b></span></li>
+<li title="Now Here's a Guy, Week 1, 2026: 183.7 points"><span class="cp-rank__n">6</span><span class="cp-rank__team">Now Here's a Guy<small>Week 1, 2026</small></span><span class="cp-rank__bar"><i style="width:88.8%"></i><b>183.7</b></span></li>
+<li title="Your Chief Concern, Week 10, 2025: 178.0 points"><span class="cp-rank__n">7</span><span class="cp-rank__team">Your Chief Concern<small>Week 10, 2025</small></span><span class="cp-rank__bar"><i style="width:86.0%"></i><b>178.0</b></span></li>
+<li title="Your Chief Concern, Week 1, 2024: 177.1 points"><span class="cp-rank__n">8</span><span class="cp-rank__team">Your Chief Concern<small>Week 1, 2024</small></span><span class="cp-rank__bar"><i style="width:85.6%"></i><b>177.1</b></span></li>
+<li title="Your Chief Concern, Week 2, 2025: 175.7 points"><span class="cp-rank__n">9</span><span class="cp-rank__team">Your Chief Concern<small>Week 2, 2025</small></span><span class="cp-rank__bar"><i style="width:84.9%"></i><b>175.7</b></span></li>
+<li title="PJ 3000, Week 5, 2026: 175.5 points"><span class="cp-rank__n">10</span><span class="cp-rank__team">PJ 3000<small>Week 5, 2026</small></span><span class="cp-rank__bar"><i style="width:84.8%"></i><b>175.5</b></span></li>
+</ol>
+</figure>
+
 ## Lowest score each week
 
 === "2026"
