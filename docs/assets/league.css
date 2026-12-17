@@ -201,6 +201,11 @@
   .md-typeset .cp-note, .md-typeset .cp-more { font-size: .75rem; }
   .md-typeset table:not([class]) :is(th, td) { line-height: 1.4; }
   .md-typeset .admonition { font-size: .8rem; }
+  /* Tables with a small second line: give the first column the room */
+  .md-typeset table:not([class]):has(td small) :is(th, td):not(:first-child) { padding-inline: .25rem; white-space: nowrap; }
+  .md-typeset table:not([class]):has(td small) :is(th, td):last-child { padding-right: .6rem; }
+  .md-typeset table:not([class]):has(td small) td:first-child { min-width: 0; width: 60%; }
+  .md-typeset table:not([class]):has(td small) th { letter-spacing: 0; }
   /* All-time standings: drop points for and against so the table fits */
   .md-typeset table:not([class]) :is(th, td):is(:nth-child(5):nth-last-child(3), :nth-child(6):nth-last-child(2)) { display: none; }
   .md-typeset .cp-wide { display: none; }

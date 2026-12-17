@@ -8,6 +8,8 @@ hide:
 
 Every pick from the last three drafts. Each is a 14-round snake draft, so the order reverses every round. Picks are numbered by round, so 3.2 is the second pick of round 3.
 
+[Best steals and pickups](steals-pickups.md){ .cp-more }
+
 === "2026"
 
     <div class="cp-board">
