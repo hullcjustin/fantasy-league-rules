@@ -1,19 +1,92 @@
 {% extends "main.html" %}
 
+{% macro team(t) %}
+<li class="cp-team{% if t.advances %} cp-team--advances{% endif %}">
+  <span class="cp-team__crest" aria-hidden="true">{{ t.crest }}</span>
+  <span class="cp-team__name">{{ t.name }}</span>
+  {% if t.score %}<b class="cp-team__score">{{ t.score }}</b>{% else %}<span class="cp-team__record">{{ t.record }}</span>{% endif %}
+</li>
+{% endmacro %}
+
+{% macro trophy() %}
+<svg class="cp-prize" viewBox="0 0 120 130" aria-hidden="true">
+  <defs><linearGradient id="cp-gold" x1="0" x2="1"><stop offset="0" stop-color="#b87a12"/><stop offset=".3" stop-color="#ffe9a3"/><stop offset=".55" stop-color="#f3b92f"/><stop offset="1" stop-color="#95600c"/></linearGradient></defs>
+  <path d="M35 22H17c0 23 9 34 23 36M85 22h18c0 23-9 34-23 36" fill="none" stroke="url(#cp-gold)" stroke-width="6"/>
+  <path d="M32 10h56v36c0 22-13 34-28 34S32 68 32 46z" fill="url(#cp-gold)"/>
+  <path d="M30 7h60v7H30zM54 79h12v16H54zM44 94h32l5 10H39z" fill="url(#cp-gold)"/>
+  <path d="M33 104h54v20H33z" fill="#0a1636" stroke="url(#cp-gold)" stroke-width="2"/>
+  <path d="M60 25l5 11 12 1.300-9 8 2.600 12L60 51l-10.600 6.300 2.600-12-9-8 12-1.300z" fill="#8a580a"/>
+  <path d="M40 18v28c0 10 3 17 7 22" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+</svg>
+{% endmacro %}
+
+{% macro throne() %}
+<svg class="cp-prize" viewBox="0 0 120 130" aria-hidden="true">
+  <defs><linearGradient id="cp-china" x1="0" x2="1"><stop offset="0" stop-color="#b9b4ae"/><stop offset=".3" stop-color="#fff"/><stop offset="1" stop-color="#9c948b"/></linearGradient><linearGradient id="cp-crown" x1="0" x2="1"><stop offset="0" stop-color="#b87a12"/><stop offset=".4" stop-color="#ffe9a3"/><stop offset="1" stop-color="#b87a12"/></linearGradient></defs>
+  <path d="M41 27L37 6l12 9L60 1l11 14 12-9-4 21z" fill="url(#cp-crown)"/>
+  <rect x="35" y="36" width="50" height="38" rx="4" fill="url(#cp-china)"/><rect x="30" y="29" width="60" height="9" rx="3" fill="url(#cp-china)"/>
+  <rect x="41" y="45" width="11" height="4" rx="2" fill="#c98b3a"/>
+  <path d="M27 84c2 18 13 25 20 28v8h26v-8c7-3 18-10 20-28z" fill="url(#cp-china)"/>
+  <ellipse cx="60" cy="82" rx="35" ry="11" fill="url(#cp-china)"/><ellipse cx="60" cy="82" rx="25" ry="6.500" fill="#3b6f8f"/>
+  <rect x="40" y="118" width="40" height="8" rx="3" fill="url(#cp-china)"/>
+</svg>
+{% endmacro %}
+
+{% macro game(teams) %}
+<div class="cp-semi">
+  <ul class="cp-game">{% for t in teams %}{{ team(t) }}{% endfor %}</ul>
+</div>
+{% endmacro %}
+
 {% block banner %}
 <div class="cp-banner cp-banner--home">
   <div class="md-grid cp-banner__inner">
-    <p class="cp-banner__kicker">{{ page.meta.hero_kicker }}</p>
-    <h1>{{ page.meta.hero_title }}</h1>
-    <dl class="cp-strip">
-      {% for fact in page.meta.facts %}
-      <div><dt>{{ fact.label }}</dt><dd>{{ fact.value }}</dd></div>
+    <div class="cp-banner__top">
+      <div>
+        <p class="cp-banner__kicker">{{ page.meta.hero_kicker }}</p>
+        <h1>{{ page.meta.hero_title }}</h1>
+      </div>
+      {% for h in page.meta.honors %}
+      <section class="cp-honor cp-honor--{{ h.style }}">
+        <span class="cp-honor__icon">{% if h.style == "gold" %}{% include ".icons/material/trophy.svg" %}{% else %}{% include ".icons/material/toilet.svg" %}{% endif %}</span>
+        <div>
+          <h2>{{ h.title }}</h2>
+          <ul>{% for t in h.teams %}<li>{% if t.year %}<b>{{ t.year }}</b> {% endif %}{{ t.name }}</li>{% endfor %}</ul>
+        </div>
+      </section>
       {% endfor %}
-    </dl>
+    </div>
   </div>
 </div>
 {% endblock %}
 
 {% block content %}
+{% if page.meta.brackets %}
+<section class="cp-brackets">
+  <h2 id="matchups">Playoff <em>matchups</em></h2>
+  <div class="cp-stages">
+  {% for b in page.meta.brackets %}
+  <article class="cp-stage cp-stage--{{ b.style }}">
+    <header>
+      <h3>{{ b.name }}</h3>
+      <p>{{ b.rule }}</p>
+      <p class="cp-stage__when">{{ page.meta.bracket_when }}</p>
+    </header>
+    <div class="cp-stage__tree">
+      {{ game(b.semis[0]) }}
+      <div class="cp-final">
+        {% if b.style == "gold" %}{{ trophy() }}{% else %}{{ throne() }}{% endif %}
+        <h4>{{ b.final_name }}</h4>
+        <p class="cp-final__week">{{ b.final_week }}</p>
+        <p class="cp-final__teams">{{ b.final[0].name }}<span>vs</span>{{ b.final[1].name }}</p>
+      </div>
+      {{ game(b.semis[1]) }}
+    </div>
+    <p class="cp-stage__note">{{ b.note }}</p>
+  </article>
+  {% endfor %}
+  </div>
+</section>
+{% endif %}
 {{ page.content }}
 {% endblock %}

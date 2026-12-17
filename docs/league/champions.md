@@ -10,6 +10,13 @@ hide:
 | 2025 | Your Chief Concern |
 | 2024 | Cincinnati Chuds |
 
+## Toilet Bowl losers
+
+| Season | Loser |
+|---|---|
+| 2025 | THE Mac Daddy |
+| 2024 | The Jerry-Go-Round |
+
 ## All-time standings
 
 Every season since 2024, as of December 16, 2026. No team has a tie. PF is points scored and PA is points against.
