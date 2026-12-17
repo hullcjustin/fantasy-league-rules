@@ -7,6 +7,50 @@ hide:
 
 The lowest and highest scoring team each week, by season. The 2026 season runs through Week 14 so far. Each season's lowest and highest scores are in bold.
 
+## All years combined
+
+Total weekly highs and lows since 2024, ranked from most to fewest. Tied teams share a rank.
+
+<div class="cp-ranks">
+<figure class="cp-rank cp-rank--high">
+<figcaption>Most weekly high scores</figcaption>
+<ol>
+<li title="2025: 6, 2024: 3"><span class="cp-rank__n">1</span><span class="cp-rank__team">Your Chief Concern</span><span class="cp-rank__bar"><i style="width:100.0%"></i><b>9</b></span></li>
+<li title="2026: 2, 2025: 3, 2024: 1"><span class="cp-rank__n">2</span><span class="cp-rank__team">Taylor Trash</span><span class="cp-rank__bar"><i style="width:66.7%"></i><b>6</b></span></li>
+<li title="2026: 1, 2025: 3, 2024: 1"><span class="cp-rank__n">3</span><span class="cp-rank__team">#2 A-hole</span><span class="cp-rank__bar"><i style="width:55.6%"></i><b>5</b></span></li>
+<li title="2026: 3, 2025: 1, 2024: 1"><span class="cp-rank__n">3</span><span class="cp-rank__team">Cincinnati Chuds</span><span class="cp-rank__bar"><i style="width:55.6%"></i><b>5</b></span></li>
+<li title="2026: 0, 2025: 1, 2024: 4"><span class="cp-rank__n">3</span><span class="cp-rank__team">THE Mac Daddy</span><span class="cp-rank__bar"><i style="width:55.6%"></i><b>5</b></span></li>
+<li title="2026: 2, 2025: 1, 2024: 1"><span class="cp-rank__n">6</span><span class="cp-rank__team">PJ 3000</span><span class="cp-rank__bar"><i style="width:44.4%"></i><b>4</b></span></li>
+<li title="2026: 1, 2025: 0, 2024: 1"><span class="cp-rank__n">7</span><span class="cp-rank__team">Hallin Gibblets</span><span class="cp-rank__bar"><i style="width:22.2%"></i><b>2</b></span></li>
+<li title="2026: 1, 2025: 0, 2024: 1"><span class="cp-rank__n">7</span><span class="cp-rank__team">Now Here&#x27;s a Guy</span><span class="cp-rank__bar"><i style="width:22.2%"></i><b>2</b></span></li>
+<li title="2025: 1, 2024: 1"><span class="cp-rank__n">7</span><span class="cp-rank__team">Renema</span><span class="cp-rank__bar"><i style="width:22.2%"></i><b>2</b></span></li>
+<li title="2026: 0, 2025: 0, 2024: 2"><span class="cp-rank__n">7</span><span class="cp-rank__team">The Jerry-Go-Round</span><span class="cp-rank__bar"><i style="width:22.2%"></i><b>2</b></span></li>
+<li title="2026: 2"><span class="cp-rank__n">7</span><span class="cp-rank__team">The Pittsy Party</span><span class="cp-rank__bar"><i style="width:22.2%"></i><b>2</b></span></li>
+<li title="2026: 2"><span class="cp-rank__n">7</span><span class="cp-rank__team">Watson, We Have A Problem</span><span class="cp-rank__bar"><i style="width:22.2%"></i><b>2</b></span></li>
+</ol>
+</figure>
+<figure class="cp-rank cp-rank--low">
+<figcaption>Most weekly low scores</figcaption>
+<ol>
+<li title="2026: 2, 2025: 3, 2024: 5"><span class="cp-rank__n">1</span><span class="cp-rank__team">Taylor Trash</span><span class="cp-rank__bar"><i style="width:100.0%"></i><b>10</b></span></li>
+<li title="2026: 2, 2025: 4, 2024: 2"><span class="cp-rank__n">2</span><span class="cp-rank__team">THE Mac Daddy</span><span class="cp-rank__bar"><i style="width:80.0%"></i><b>8</b></span></li>
+<li title="2026: 2, 2025: 1, 2024: 3"><span class="cp-rank__n">3</span><span class="cp-rank__team">#2 A-hole</span><span class="cp-rank__bar"><i style="width:60.0%"></i><b>6</b></span></li>
+<li title="2026: 2, 2025: 1, 2024: 3"><span class="cp-rank__n">3</span><span class="cp-rank__team">Hallin Gibblets</span><span class="cp-rank__bar"><i style="width:60.0%"></i><b>6</b></span></li>
+<li title="2026: 1, 2025: 3, 2024: 1"><span class="cp-rank__n">5</span><span class="cp-rank__team">Now Here&#x27;s a Guy</span><span class="cp-rank__bar"><i style="width:50.0%"></i><b>5</b></span></li>
+<li title="2026: 3, 2025: 0, 2024: 0"><span class="cp-rank__n">6</span><span class="cp-rank__team">The Jerry-Go-Round</span><span class="cp-rank__bar"><i style="width:30.0%"></i><b>3</b></span></li>
+<li title="2026: 0, 2025: 2, 2024: 0"><span class="cp-rank__n">7</span><span class="cp-rank__team">PJ 3000</span><span class="cp-rank__bar"><i style="width:20.0%"></i><b>2</b></span></li>
+<li title="2025: 1, 2024: 1"><span class="cp-rank__n">7</span><span class="cp-rank__team">Renema</span><span class="cp-rank__bar"><i style="width:20.0%"></i><b>2</b></span></li>
+<li title="2026: 0, 2025: 1, 2024: 0"><span class="cp-rank__n">9</span><span class="cp-rank__team">Cincinnati Chuds</span><span class="cp-rank__bar"><i style="width:10.0%"></i><b>1</b></span></li>
+<li title="2026: 1"><span class="cp-rank__n">9</span><span class="cp-rank__team">The Pittsy Party</span><span class="cp-rank__bar"><i style="width:10.0%"></i><b>1</b></span></li>
+<li title="2026: 1"><span class="cp-rank__n">9</span><span class="cp-rank__team">Watson, We Have A Problem</span><span class="cp-rank__bar"><i style="width:10.0%"></i><b>1</b></span></li>
+<li title="2025: 0, 2024: 1"><span class="cp-rank__n">9</span><span class="cp-rank__team">Your Chief Concern</span><span class="cp-rank__bar"><i style="width:10.0%"></i><b>1</b></span></li>
+</ol>
+</figure>
+</div>
+
+Not every team has played all three seasons. Watson, We Have A Problem and The Pittsy Party started in 2026, and Your Chief Concern and Renema played in 2024 and 2025.
+{ .cp-note }
+
 ## Lowest score each week
 
 === "2026"

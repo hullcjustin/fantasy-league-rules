@@ -189,6 +189,19 @@
 .cp-pick--dst { --pos: #7a5c45; }
 .cp-pick--none b { font-weight: 400; }
 
+/* Ranked bar charts */
+.cp-ranks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; margin: 1rem 0; }
+.md-typeset .cp-rank { width: auto; max-width: none; margin: 0; text-align: left; }
+.md-typeset .cp-rank figcaption { max-width: none; margin: 0 0 .5rem; font-style: normal; font-weight: 700; font-size: .8rem; color: var(--md-default-fg-color); }
+.md-typeset .cp-rank ol { margin: 0; padding: 0; list-style: none; }
+.md-typeset .cp-rank ol li { display: grid; grid-template-columns: 1.1rem minmax(0, 9rem) minmax(0, 1fr); gap: .5rem; align-items: center; margin: 0; padding: .28rem 0; font-size: .7rem; line-height: 1.25; }
+.cp-rank li:hover { background: var(--md-default-fg-color--lightest); }
+.cp-rank__n { text-align: right; color: var(--md-default-fg-color--light); font-variant-numeric: tabular-nums; }
+.cp-rank__bar { display: flex; align-items: center; gap: .4rem; padding-right: 1.4rem; }
+.cp-rank__bar i { flex: none; height: .8rem; border-radius: 0 4px 4px 0; background: var(--bar); }
+.cp-rank--high { --bar: #1c7ed6; }
+.cp-rank--low { --bar: #d9620a; }
+
 /* No repository link, so don't hold space for it */
 .md-header__source { display: none; }
 
@@ -239,6 +252,9 @@
   .md-typeset .cp-stage__note { font-size: .75rem; line-height: 1.45; }
 
   .cp-cols { grid-template-columns: minmax(0, 1fr); }
+  .cp-ranks { grid-template-columns: minmax(0, 1fr); }
+  .md-typeset .cp-rank ol li { grid-template-columns: 1.1rem minmax(0, 8.6rem) minmax(0, 1fr); font-size: .75rem; }
+  .md-typeset .cp-rank figcaption { font-size: .9rem; }
 
   .md-typeset .cp-draft { display: block; min-width: 0; font-size: .75rem; }
   .cp-draft thead { display: none; }
