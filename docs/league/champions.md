@@ -19,7 +19,10 @@ hide:
 
 ## All-time standings
 
-Every season since 2024, as of December 16, 2026. No team has a tie. PF is points scored and PA is points against.
+Every season since 2024, as of December 16, 2026. No team has a tie.
+
+PF is points scored and PA is points against.
+{ .cp-wide }
 
 | Team | W | L | Pct | PF | PA | Seasons |
 |---|---:|---:|---:|---:|---:|---|

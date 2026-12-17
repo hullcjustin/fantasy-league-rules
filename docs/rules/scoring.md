@@ -6,13 +6,13 @@ Each matchup is decided by total points for the week.
 
     | Play | Points |
     |---|---:|
-    | Passing yards | 0.04 per yard (1 per 25) |
+    | Passing yards | 0.04 per yard (1&nbsp;per&nbsp;25) |
     | Passing touchdown | 6 |
     | Interception thrown | −2 |
-    | Rushing yards | 0.1 per yard (1 per 10) |
+    | Rushing yards | 0.1 per yard (1&nbsp;per&nbsp;10) |
     | Rushing touchdown | 6 |
     | Reception | 1 |
-    | Receiving yards | 0.1 per yard (1 per 10) |
+    | Receiving yards | 0.1 per yard (1&nbsp;per&nbsp;10) |
     | Receiving touchdown | 6 |
     | Two-point conversion (passing, rushing or receiving) | 2 |
     | Two-point conversion on a fumble recovery | 2 |
