@@ -1,0 +1,74 @@
+site_name: Fantasy League Rules
+site_description: Official rules, scoring, and history for our fantasy football league
+site_url: https://hullcjustin.github.io/fantasy-league-rules/
+repo_url: https://github.com/hullcjustin/fantasy-league-rules
+repo_name: hullcjustin/fantasy-league-rules
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  icon:
+    logo: material/football
+  favicon: assets/favicon.svg
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - content.tabs.link
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+
+validation:
+  links:
+    anchors: warn
+
+nav:
+  - Home: index.md
+  - Rules:
+      - League Basics: rules/basics.md
+      - Scoring: rules/scoring.md
+      - Rosters: rules/rosters.md
+      - Draft: rules/draft.md
+      - Waivers & Trades: rules/waivers-trades.md
+      - Playoffs: rules/playoffs.md
+      - Dues & Payouts: rules/dues-payouts.md
+      - Conduct: rules/conduct.md
+  - League:
+      - Members: league/members.md
+      - Past Champions: league/champions.md
+      - Rule Changes: league/rule-changes.md
