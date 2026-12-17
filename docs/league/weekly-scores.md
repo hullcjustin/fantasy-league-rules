@@ -5,61 +5,181 @@ hide:
 
 # Weekly Highs & Lows
 
-The lowest and highest scoring team each week of the 2026 season, through Week 14. The season's lowest and highest scores are in bold.
+The lowest and highest scoring team each week, by season. The 2026 season runs through Week 14 so far. Each season's lowest and highest scores are in bold.
 
 ## Lowest score each week
 
-| Week | Team | Points |
-|---|---|---:|
-| 1 | The Pittsy Party | 102.6 |
-| 2 | Now Here's a Guy | 76.1 |
-| 3 | The Jerry-Go-Round | 103.7 |
-| 4 | The Jerry-Go-Round | 89.1 |
-| 5 | The Jerry-Go-Round | 118.5 |
-| 6 | #2 A-hole | 75.9 |
-| 7 | Hallin Gibblets | 81.6 |
-| 8 | Taylor Trash | 76.9 |
-| 9 | THE Mac Daddy | 96.2 |
-| 10 | Taylor Trash | 97.1 |
-| 11 | #2 A-hole | 83.3 |
-| 12 | THE Mac Daddy | 108.9 |
-| 13 | **Watson, We Have A Problem** | **61.4** |
-| 14 | Hallin Gibblets | 90.6 |
+=== "2026"
+
+    | Week | Team | Points |
+    |---|---|---:|
+    | 1 | The Pittsy Party | 102.6 |
+    | 2 | Now Here's a Guy | 76.1 |
+    | 3 | The Jerry-Go-Round | 103.7 |
+    | 4 | The Jerry-Go-Round | 89.1 |
+    | 5 | The Jerry-Go-Round | 118.5 |
+    | 6 | #2 A-hole | 75.9 |
+    | 7 | Hallin Gibblets | 81.6 |
+    | 8 | Taylor Trash | 76.9 |
+    | 9 | THE Mac Daddy | 96.2 |
+    | 10 | Taylor Trash | 97.1 |
+    | 11 | #2 A-hole | 83.3 |
+    | 12 | THE Mac Daddy | 108.9 |
+    | 13 | **Watson, We Have A Problem** | **61.4** |
+    | 14 | Hallin Gibblets | 90.6 |
+
+=== "2025"
+
+    | Week | Team | Points |
+    |---|---|---:|
+    | 1 | Cincinnati Chuds | 89.3 |
+    | 2 | Now Here's a Guy | 89.9 |
+    | 3 | PJ 3000 | 89.7 |
+    | 4 | THE Mac Daddy | 108.9 |
+    | 5 | PJ 3000 | 90.1 |
+    | 6 | **Now Here's a Guy** | **81.0** |
+    | 7 | Taylor Trash | 96.6 |
+    | 8 | THE Mac Daddy | 99.2 |
+    | 9 | Taylor Trash | 93.8 |
+    | 10 | #2 A-hole | 87.3 |
+    | 11 | Renema | 92.0 |
+    | 12 | THE Mac Daddy | 94.4 |
+    | 13 | Hallin Gibblets | 86.7 |
+    | 14 | Now Here's a Guy | 93.5 |
+    | 15 | Taylor Trash | 101.4 |
+    | 16 | THE Mac Daddy | 134.8 |
+
+=== "2024"
+
+    | Week | Team | Points |
+    |---|---|---:|
+    | 1 | THE Mac Daddy | 100.2 |
+    | 2 | Taylor Trash | 98.6 |
+    | 3 | **Taylor Trash** | **53.3** |
+    | 4 | #2 A-hole | 83.5 |
+    | 5 | Hallin Gibblets | 94.5 |
+    | 6 | #2 A-hole | 93.1 |
+    | 7 | THE Mac Daddy | 98.0 |
+    | 8 | Taylor Trash | 111.3 |
+    | 9 | Taylor Trash | 99.1 |
+    | 10 | #2 A-hole | 90.0 |
+    | 11 | Taylor Trash | 93.7 |
+    | 12 | Now Here's a Guy | 77.9 |
+    | 13 | Hallin Gibblets | 101.9 |
+    | 14 | Renema | 112.6 |
+    | 15 | Hallin Gibblets | 108.5 |
+    | 16 | Your Chief Concern | 99.9 |
 
 ## Highest score each week
 
-| Week | Team | Points |
-|---|---|---:|
-| 1 | Now Here's a Guy | 183.7 |
-| 2 | The Pittsy Party | 155.4 |
-| 3 | Cincinnati Chuds | 147.1 |
-| 4 | Cincinnati Chuds | 170.2 |
-| 5 | PJ 3000 | 175.5 |
-| 6 | Watson, We Have A Problem | 146.2 |
-| 7 | Cincinnati Chuds | 150.0 |
-| 8 | Watson, We Have A Problem | 165.8 |
-| 9 | PJ 3000 | 167.6 |
-| 10 | **Hallin Gibblets** | **203.5** |
-| 11 | Taylor Trash | 141.4 |
-| 12 | The Pittsy Party | 156.3 |
-| 13 | #2 A-hole | 159.1 |
-| 14 | Taylor Trash | 153.3 |
+=== "2026"
+
+    | Week | Team | Points |
+    |---|---|---:|
+    | 1 | Now Here's a Guy | 183.7 |
+    | 2 | The Pittsy Party | 155.4 |
+    | 3 | Cincinnati Chuds | 147.1 |
+    | 4 | Cincinnati Chuds | 170.2 |
+    | 5 | PJ 3000 | 175.5 |
+    | 6 | Watson, We Have A Problem | 146.2 |
+    | 7 | Cincinnati Chuds | 150.0 |
+    | 8 | Watson, We Have A Problem | 165.8 |
+    | 9 | PJ 3000 | 167.6 |
+    | 10 | **Hallin Gibblets** | **203.5** |
+    | 11 | Taylor Trash | 141.4 |
+    | 12 | The Pittsy Party | 156.3 |
+    | 13 | #2 A-hole | 159.1 |
+    | 14 | Taylor Trash | 153.3 |
+
+=== "2025"
+
+    | Week | Team | Points |
+    |---|---|---:|
+    | 1 | Taylor Trash | 149.0 |
+    | 2 | Your Chief Concern | 175.7 |
+    | 3 | #2 A-hole | 150.0 |
+    | 4 | #2 A-hole | 170.8 |
+    | 5 | Your Chief Concern | 189.8 |
+    | 6 | Your Chief Concern | 163.0 |
+    | 7 | **Your Chief Concern** | **206.9** |
+    | 8 | #2 A-hole | 172.0 |
+    | 9 | PJ 3000 | 143.9 |
+    | 10 | Your Chief Concern | 178.0 |
+    | 11 | Taylor Trash | 170.9 |
+    | 12 | Cincinnati Chuds | 156.4 |
+    | 13 | THE Mac Daddy | 173.8 |
+    | 14 | Taylor Trash | 155.9 |
+    | 15 | Renema | 155.9 |
+    | 16 | Your Chief Concern | 164.4 |
+
+=== "2024"
+
+    | Week | Team | Points |
+    |---|---|---:|
+    | 1 | Your Chief Concern | 177.1 |
+    | 2 | #2 A-hole | 167.9 |
+    | 3 | THE Mac Daddy | 162.0 |
+    | 4 | THE Mac Daddy | 158.4 |
+    | 5 | Your Chief Concern | 157.5 |
+    | 6 | The Jerry-Go-Round | 156.2 |
+    | 7 | Cincinnati Chuds | 142.6 |
+    | 8 | THE Mac Daddy | 165.8 |
+    | 9 | Hallin Gibblets | 173.4 |
+    | 10 | **The Jerry-Go-Round** | **191.0** |
+    | 11 | Now Here's a Guy | 175.3 |
+    | 12 | Your Chief Concern | 152.0 |
+    | 13 | Renema | 166.2 |
+    | 14 | THE Mac Daddy | 161.9 |
+    | 15 | Taylor Trash | 175.1 |
+    | 16 | PJ 3000 | 143.1 |
 
 ## Season count
 
 How many times each team has had the week's lowest or highest score.
 
-| Team | Lows | Highs |
-|---|---:|---:|
-| The Jerry-Go-Round | 3 | 0 |
-| THE Mac Daddy | 2 | 0 |
-| #2 A-hole | 2 | 1 |
-| Hallin Gibblets | 2 | 1 |
-| Taylor Trash | 2 | 2 |
-| Now Here's a Guy | 1 | 1 |
-| The Pittsy Party | 1 | 2 |
-| Watson, We Have A Problem | 1 | 2 |
-| PJ 3000 | 0 | 2 |
-| Cincinnati Chuds | 0 | 3 |
+=== "2026"
 
-Scores come from CBS Sports. Teams on a bye don't count that week.
+    | Team | Lows | Highs |
+    |---|---:|---:|
+    | The Jerry-Go-Round | 3 | 0 |
+    | THE Mac Daddy | 2 | 0 |
+    | #2 A-hole | 2 | 1 |
+    | Hallin Gibblets | 2 | 1 |
+    | Taylor Trash | 2 | 2 |
+    | Now Here's a Guy | 1 | 1 |
+    | The Pittsy Party | 1 | 2 |
+    | Watson, We Have A Problem | 1 | 2 |
+    | PJ 3000 | 0 | 2 |
+    | Cincinnati Chuds | 0 | 3 |
+
+=== "2025"
+
+    | Team | Lows | Highs |
+    |---|---:|---:|
+    | THE Mac Daddy | 4 | 1 |
+    | Now Here's a Guy | 3 | 0 |
+    | Taylor Trash | 3 | 3 |
+    | PJ 3000 | 2 | 1 |
+    | Hallin Gibblets | 1 | 0 |
+    | Cincinnati Chuds | 1 | 1 |
+    | Renema | 1 | 1 |
+    | #2 A-hole | 1 | 3 |
+    | The Jerry-Go-Round | 0 | 0 |
+    | Your Chief Concern | 0 | 6 |
+
+=== "2024"
+
+    | Team | Lows | Highs |
+    |---|---:|---:|
+    | Taylor Trash | 5 | 1 |
+    | #2 A-hole | 3 | 1 |
+    | Hallin Gibblets | 3 | 1 |
+    | THE Mac Daddy | 2 | 4 |
+    | Now Here's a Guy | 1 | 1 |
+    | Renema | 1 | 1 |
+    | Your Chief Concern | 1 | 3 |
+    | Cincinnati Chuds | 0 | 1 |
+    | PJ 3000 | 0 | 1 |
+    | The Jerry-Go-Round | 0 | 2 |
+
+Scores come from CBS Sports. Teams without a game don't count that week, so playoff weeks have fewer teams. Teams are shown under their current names.
