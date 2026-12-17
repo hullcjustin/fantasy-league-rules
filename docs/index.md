@@ -98,6 +98,8 @@ hide:
 As of December 16, 2026.
 { .cp-note }
 
+[Weekly highs and lows](league/weekly-scores.md){ .cp-more }
+
 [All-time standings](league/champions.md#all-time-standings){ .cp-more }
 
 </div>
