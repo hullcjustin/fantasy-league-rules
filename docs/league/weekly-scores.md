@@ -43,7 +43,7 @@ The lowest and highest scoring team each week of the 2026 season, through Week 1
 | 11 | Taylor Trash | 141.4 |
 | 12 | The Pittsy Party | 156.3 |
 | 13 | #2 A-hole | 159.1 |
-| 14 | Watson, We Have A Problem | 160.4 |
+| 14 | Taylor Trash | 153.3 |
 
 ## Season count
 
@@ -55,11 +55,11 @@ How many times each team has had the week's lowest or highest score.
 | THE Mac Daddy | 2 | 0 |
 | #2 A-hole | 2 | 1 |
 | Hallin Gibblets | 2 | 1 |
-| Taylor Trash | 2 | 1 |
+| Taylor Trash | 2 | 2 |
 | Now Here's a Guy | 1 | 1 |
 | The Pittsy Party | 1 | 2 |
-| Watson, We Have A Problem | 1 | 3 |
+| Watson, We Have A Problem | 1 | 2 |
 | PJ 3000 | 0 | 2 |
 | Cincinnati Chuds | 0 | 3 |
 
-Scores come from CBS Sports. Teams on a bye in Week 14 still count, because CBS counts their scores.
+Scores come from CBS Sports. Teams on a bye don't count that week.
