@@ -1,23 +1,102 @@
-# Fantasy League Rules
+---
+template: home.html
+title: Home
+hero_kicker: Welcome to the official rulebook
+hero_title: Contenders & Pretenders
+facts:
+  - label: Teams
+    value: "10"
+  - label: Matchups a week
+    value: "2"
+  - label: Points per catch
+    value: "1"
+  - label: Roster spots
+    value: "14"
+  - label: Waiver budget
+    value: "$500"
+hide:
+  - navigation
+  - toc
+---
 
-The home for our league's rules, scoring, and history.
+<div class="cp-cols" markdown>
 
-!!! warning "Draft: not official yet"
-    These pages are a starter template. Values marked *TBD* need to be filled in, and nothing here is binding until the commissioner removes this notice.
+<div class="cp-col" markdown>
 
-## Find a rule
+## League *standings*
 
-| Question | Page |
+| AFC | Record |
+|---|---:|
+| Taylor Trash | 15-12-0 |
+| Watson, We Have A Problem | 14-12-0 |
+| The Pittsy Party | 12-16-0 |
+| Hallin Gibblets | 11-17-0 |
+| #2 A-hole | 6-20-0 |
+
+| NFC | Record |
+|---|---:|
+| PJ 3000 | 22-4-0 |
+| Cincinnati Chuds | 16-10-0 |
+| THE Mac Daddy | 15-12-0 |
+| Now Here's a Guy | 12-16-0 |
+| The Jerry-Go-Round | 12-16-0 |
+
+As of December 16, 2026.
+{ .cp-note }
+
+[All-time standings](league/champions.md#all-time-standings){ .cp-more }
+
+</div>
+
+<div class="cp-col cp-feed" markdown>
+
+## The *rulebook*
+
+- :material-clipboard-list-outline: **[League Basics](rules/basics.md)**  
+  How the league is set up and how rules change
+- :material-scoreboard-outline: **[Scoring](rules/scoring.md)**  
+  Points for offense, kicking and defense
+- :material-football-helmet: **[Rosters](rules/rosters.md)**  
+  Starting spots, bench and lineup locks
+- :material-account-group-outline: **[Draft](rules/draft.md)**  
+  Date, format and time per pick
+- :material-swap-horizontal: **[Waivers & Trades](rules/waivers-trades.md)**  
+  Bidding, deadlines and trade approval
+- :material-tournament: **[Playoffs](rules/playoffs.md)**  
+  The play-in, bracket and Toilet Bowl
+- :material-cash-multiple: **[Dues & Payouts](rules/dues-payouts.md)**  
+  What it costs and what you can win (not filled in yet)
+- :material-whistle-outline: **[Conduct](rules/conduct.md)**  
+  Fair play, penalties and disputes (not filled in yet)
+
+</div>
+
+<div class="cp-col" markdown>
+
+## Season *calendar*
+
+| 2026 | Event |
 |---|---|
-| How does the league work? | [League Basics](rules/basics.md) |
-| How many points is that worth? | [Scoring](rules/scoring.md) |
-| Who can I start? | [Rosters](rules/rosters.md) |
-| When and how do we draft? | [Draft](rules/draft.md) |
-| How do I add or trade a player? | [Waivers & Trades](rules/waivers-trades.md) |
-| Who makes the playoffs? | [Playoffs](rules/playoffs.md) |
-| What does it cost, and what can I win? | [Dues & Payouts](rules/dues-payouts.md) |
-| What happens if someone breaks a rule? | [Conduct](rules/conduct.md) |
+| Aug 31 | [Draft](rules/draft.md) |
+| Oct 31 | [Trade deadline](rules/waivers-trades.md#trades) |
+| Week 13 | Regular season ends |
+| Week 14 | [Play-in game](rules/playoffs.md#play-in-game) |
+| Week 15 | Semifinals |
+| Week 16 | Championship |
 
-## Suggest a change
+## Past *champions*
 
-Use the pencil icon at the top of any page to propose an edit on GitHub. The commissioner reviews every proposal. Adopted changes are listed under [Rule Changes](league/rule-changes.md).
+| Season | Champion |
+|---|---|
+| 2025 | Your Chief Concern |
+| 2024 | Cincinnati Chuds |
+
+## Rule *changes*
+
+**2026:** New playoff format, with a Week 14 play-in game and a Toilet Bowl.
+
+[All rule changes](league/rule-changes.md){ .cp-more }
+
+</div>
+
+</div>

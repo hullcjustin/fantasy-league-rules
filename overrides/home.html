@@ -1,0 +1,19 @@
+{% extends "main.html" %}
+
+{% block banner %}
+<div class="cp-banner cp-banner--home">
+  <div class="md-grid cp-banner__inner">
+    <p class="cp-banner__kicker">{{ page.meta.hero_kicker }}</p>
+    <h1>{{ page.meta.hero_title }}</h1>
+    <dl class="cp-strip">
+      {% for fact in page.meta.facts %}
+      <div><dt>{{ fact.label }}</dt><dd>{{ fact.value }}</dd></div>
+      {% endfor %}
+    </dl>
+  </div>
+</div>
+{% endblock %}
+
+{% block content %}
+{{ page.content }}
+{% endblock %}

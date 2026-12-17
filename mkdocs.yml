@@ -1,5 +1,5 @@
-site_name: Fantasy League Rules
-site_description: Official rules, scoring, and history for our fantasy football league
+site_name: Contenders & Pretenders
+site_description: Rules, scoring, and history for the Contenders & Pretenders fantasy football league
 site_url: https://hullcjustin.github.io/fantasy-league-rules/
 repo_url: https://github.com/hullcjustin/fantasy-league-rules
 repo_name: hullcjustin/fantasy-league-rules
@@ -7,25 +7,30 @@ edit_uri: edit/main/docs/
 
 theme:
   name: material
+  custom_dir: overrides
+  font:
+    text: Barlow
+    code: Roboto Mono
   icon:
     logo: material/football
   favicon: assets/favicon.svg
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: green
-      accent: amber
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: green
-      accent: amber
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
   features:
+    - navigation.tabs
     - navigation.sections
     - navigation.top
     - navigation.footer
@@ -34,16 +39,23 @@ theme:
     - content.action.edit
     - content.tabs.link
 
+extra_css:
+  - assets/league.css
+
 plugins:
   - search
 
 markdown_extensions:
   - admonition
   - attr_list
+  - md_in_html
   - tables
   - toc:
       permalink: true
   - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
   - pymdownx.highlight
   - pymdownx.superfences:
       custom_fences:

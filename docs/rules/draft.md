@@ -1,20 +1,17 @@
 # Draft
 
-| Setting | Value |
+| Setting | 2026 season |
 |---|---|
-| Date and time | *TBD* |
-| Location or platform | *TBD* |
-| Type (snake, auction) | *TBD* |
-| Time per pick | *TBD* |
+| Date and time | August 31, 2026, 8:00 pm ET |
+| Format | Live draft |
+| Order type | Snake |
+| Rounds | 14 |
+| Time per pick | 50 seconds |
+
+## If the clock runs out
+
+The draft robot is on. If you miss your pick, it picks for you automatically.
 
 ## Draft order
 
 *TBD: how the order is set.*
-
-## Missed picks and absences
-
-*TBD: what happens when a manager can't attend or runs out of time.*
-
-## Keepers
-
-*TBD: how many, what they cost, and the deadline. Remove this section if the league has no keepers.*
