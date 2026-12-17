@@ -15,3 +15,7 @@ The draft robot is on. If you miss your pick, it picks for you automatically.
 ## Draft order
 
 *TBD: how the order is set.*
+
+## Past drafts
+
+See every pick from the last three drafts on the [Draft Results](../league/draft-results.md) page.

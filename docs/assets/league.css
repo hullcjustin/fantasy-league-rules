@@ -169,6 +169,26 @@
   .cp-cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .cp-feed { grid-column: 1 / -1; order: -1; }
 }
+/* Draft board: one column per team on wide screens, a list of picks on phones */
+.cp-board { overflow-x: auto; margin: 1rem 0; }
+.md-typeset .cp-draft { width: 100%; min-width: 52rem; table-layout: fixed; border-collapse: separate; border-spacing: 3px; font-size: .6rem; line-height: 1.25; }
+.cp-draft thead th { padding: .4rem .2rem; background: var(--cp-blue); color: #fff; font-weight: 700; text-align: center; vertical-align: middle; }
+.cp-draft thead th:first-child { width: 2.6rem; }
+.cp-draft tbody th { text-align: center; vertical-align: middle; font-weight: 700; }
+.cp-draft tbody th span { display: none; }
+.cp-pick { --pos: #64748b; height: 3rem; padding: .3rem .35rem; vertical-align: top; border-left: 3px solid var(--pos); background: color-mix(in srgb, var(--pos) 14%, var(--md-default-bg-color)); }
+.cp-pick small { display: block; opacity: .8; font-size: .55rem; }
+.cp-pick b { display: block; }
+.cp-pick i { display: none; font-style: normal; }
+.cp-pick i.cp-traded { display: block; font-size: .55rem; opacity: .8; }
+.cp-pick--qb { --pos: #d6336c; }
+.cp-pick--rb { --pos: #0f9d6b; }
+.cp-pick--wr { --pos: #1c7ed6; }
+.cp-pick--te { --pos: #e8890c; }
+.cp-pick--k { --pos: #8250df; }
+.cp-pick--dst { --pos: #7a5c45; }
+.cp-pick--none b { font-weight: 400; }
+
 /* No repository link, so don't hold space for it */
 .md-header__source { display: none; }
 
@@ -214,6 +234,15 @@
   .md-typeset .cp-stage__note { font-size: .75rem; line-height: 1.45; }
 
   .cp-cols { grid-template-columns: minmax(0, 1fr); }
+
+  .md-typeset .cp-draft { display: block; min-width: 0; font-size: .75rem; }
+  .cp-draft thead { display: none; }
+  .cp-draft tbody { display: block; }
+  .cp-draft tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .3rem; margin-bottom: 1.2rem; }
+  .cp-draft tbody th { grid-column: 1 / -1; order: 0; text-align: left; font-size: .9rem; }
+  .cp-draft tbody th span { display: inline; }
+  .cp-pick { height: auto; padding: .4rem .5rem; }
+  .cp-pick small, .cp-pick i, .cp-pick i.cp-traded { display: block; font-size: .65rem; opacity: .85; }
 }
 @media (prefers-reduced-motion: reduce) {
   .cp-stage::before, .cp-stage::after { animation: none; transform: rotate(var(--to)); }

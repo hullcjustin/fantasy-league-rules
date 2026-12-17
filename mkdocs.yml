@@ -79,5 +79,6 @@ nav:
   - League:
       - Members: league/members.md
       - Weekly Highs & Lows: league/weekly-scores.md
+      - Draft Results: league/draft-results.md
       - Past Champions: league/champions.md
       - Rule Changes: league/rule-changes.md
