@@ -210,7 +210,7 @@
   .cp-team__name { align-self: end; font-size: 1rem; }
   .cp-team__record, .cp-team__score { grid-column: 2; align-self: start; font-size: .7rem; line-height: 1.3; }
   .cp-team__score { font-size: 1rem; }
-  .cp-prize { width: 4.6rem; }
+  .cp-prize, .md-top { display: none; }
   .md-typeset .cp-final h4 { font-size: 1.05rem; }
   .md-typeset .cp-final .cp-final__teams { display: none; }
   .md-typeset .cp-stage__note { font-size: .75rem; line-height: 1.45; }
