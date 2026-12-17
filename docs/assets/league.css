@@ -203,6 +203,7 @@
 .cp-rank--wide .cp-rank__bar { padding-right: 2.4rem; }
 .cp-rank--high { --bar: #1c7ed6; }
 .cp-rank--low { --bar: #d9620a; }
+.cp-rank--pickup { --bar: #0f9d6b; }
 
 /* No repository link, so don't hold space for it */
 .md-header__source { display: none; }

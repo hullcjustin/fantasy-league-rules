@@ -7,7 +7,89 @@ hide:
 
 The 10 best draft steals and 10 best waiver pickups of each season. They're ranked by **gain**: the points a player scored beyond what you'd expect for his draft spot, or beyond a replacement-level player for pickups.
 
-## Draft steals
+## All years combined
+
+How many times each team made the yearly top 10 lists below, adding up all three seasons. Tied teams share a rank.
+
+<div class="cp-ranks">
+<figure class="cp-rank cp-rank--high">
+<figcaption>Most top 10 draft steals</figcaption>
+<ol>
+<li title="2026: 1, 2025: 3, 2024: 1"><span class="cp-rank__n">1</span><span class="cp-rank__team">#2 A-hole</span><span class="cp-rank__bar"><i style="width:100.0%"></i><b>5</b></span></li>
+<li title="2026: 2, 2025: 0, 2024: 2"><span class="cp-rank__n">2</span><span class="cp-rank__team">Taylor Trash</span><span class="cp-rank__bar"><i style="width:80.0%"></i><b>4</b></span></li>
+<li title="2026: 1, 2025: 1, 2024: 2"><span class="cp-rank__n">2</span><span class="cp-rank__team">The Jerry-Go-Round</span><span class="cp-rank__bar"><i style="width:80.0%"></i><b>4</b></span></li>
+<li title="2026: 0, 2025: 1, 2024: 2"><span class="cp-rank__n">4</span><span class="cp-rank__team">Now Here&#x27;s a Guy</span><span class="cp-rank__bar"><i style="width:60.0%"></i><b>3</b></span></li>
+<li title="2026: 1, 2025: 0, 2024: 1"><span class="cp-rank__n">5</span><span class="cp-rank__team">Cincinnati Chuds</span><span class="cp-rank__bar"><i style="width:40.0%"></i><b>2</b></span></li>
+<li title="2026: 0, 2025: 1, 2024: 1"><span class="cp-rank__n">5</span><span class="cp-rank__team">Hallin Gibblets</span><span class="cp-rank__bar"><i style="width:40.0%"></i><b>2</b></span></li>
+<li title="2026: 1, 2025: 1, 2024: 0"><span class="cp-rank__n">5</span><span class="cp-rank__team">PJ 3000</span><span class="cp-rank__bar"><i style="width:40.0%"></i><b>2</b></span></li>
+<li title="2026: 1, 2025: 1, 2024: 0"><span class="cp-rank__n">5</span><span class="cp-rank__team">THE Mac Daddy</span><span class="cp-rank__bar"><i style="width:40.0%"></i><b>2</b></span></li>
+<li title="2026: 2, 2025: 0, 2024: 0"><span class="cp-rank__n">5</span><span class="cp-rank__team">The Pittsy Party</span><span class="cp-rank__bar"><i style="width:40.0%"></i><b>2</b></span></li>
+<li title="2026: 0, 2025: 2, 2024: 0"><span class="cp-rank__n">5</span><span class="cp-rank__team">Your Chief Concern</span><span class="cp-rank__bar"><i style="width:40.0%"></i><b>2</b></span></li>
+<li title="2026: 0, 2025: 0, 2024: 1"><span class="cp-rank__n">11</span><span class="cp-rank__team">Renema</span><span class="cp-rank__bar"><i style="width:20.0%"></i><b>1</b></span></li>
+<li title="2026: 1, 2025: 0, 2024: 0"><span class="cp-rank__n">11</span><span class="cp-rank__team">Watson, We Have A Problem</span><span class="cp-rank__bar"><i style="width:20.0%"></i><b>1</b></span></li>
+</ol>
+</figure>
+<figure class="cp-rank cp-rank--pickup">
+<figcaption>Most top 10 waiver pickups</figcaption>
+<ol>
+<li title="2026: 3, 2025: 2, 2024: 2"><span class="cp-rank__n">1</span><span class="cp-rank__team">Cincinnati Chuds</span><span class="cp-rank__bar"><i style="width:100.0%"></i><b>7</b></span></li>
+<li title="2026: 2, 2025: 3, 2024: 1"><span class="cp-rank__n">2</span><span class="cp-rank__team">PJ 3000</span><span class="cp-rank__bar"><i style="width:85.7%"></i><b>6</b></span></li>
+<li title="2026: 0, 2025: 1, 2024: 2"><span class="cp-rank__n">3</span><span class="cp-rank__team">THE Mac Daddy</span><span class="cp-rank__bar"><i style="width:42.9%"></i><b>3</b></span></li>
+<li title="2026: 0, 2025: 2, 2024: 1"><span class="cp-rank__n">3</span><span class="cp-rank__team">Your Chief Concern</span><span class="cp-rank__bar"><i style="width:42.9%"></i><b>3</b></span></li>
+<li title="2026: 1, 2025: 0, 2024: 1"><span class="cp-rank__n">5</span><span class="cp-rank__team">#2 A-hole</span><span class="cp-rank__bar"><i style="width:28.6%"></i><b>2</b></span></li>
+<li title="2026: 0, 2025: 1, 2024: 1"><span class="cp-rank__n">5</span><span class="cp-rank__team">Renema</span><span class="cp-rank__bar"><i style="width:28.6%"></i><b>2</b></span></li>
+<li title="2026: 1, 2025: 0, 2024: 1"><span class="cp-rank__n">5</span><span class="cp-rank__team">Taylor Trash</span><span class="cp-rank__bar"><i style="width:28.6%"></i><b>2</b></span></li>
+<li title="2026: 1, 2025: 1, 2024: 0"><span class="cp-rank__n">5</span><span class="cp-rank__team">The Jerry-Go-Round</span><span class="cp-rank__bar"><i style="width:28.6%"></i><b>2</b></span></li>
+<li title="2026: 2, 2025: 0, 2024: 0"><span class="cp-rank__n">5</span><span class="cp-rank__team">Watson, We Have A Problem</span><span class="cp-rank__bar"><i style="width:28.6%"></i><b>2</b></span></li>
+<li title="2026: 0, 2025: 0, 2024: 1"><span class="cp-rank__n">10</span><span class="cp-rank__team">Now Here&#x27;s a Guy</span><span class="cp-rank__bar"><i style="width:14.3%"></i><b>1</b></span></li>
+<li title="2026: 0, 2025: 0, 2024: 0"><span class="cp-rank__n">11</span><span class="cp-rank__team">Hallin Gibblets</span><span class="cp-rank__bar"><i style="width:0.0%"></i><b>0</b></span></li>
+<li title="2026: 0, 2025: 0, 2024: 0"><span class="cp-rank__n">11</span><span class="cp-rank__team">The Pittsy Party</span><span class="cp-rank__bar"><i style="width:0.0%"></i><b>0</b></span></li>
+</ol>
+</figure>
+</div>
+
+Not every team has played all three seasons. Watson, We Have A Problem and The Pittsy Party started in 2026, and Your Chief Concern and Renema played in 2024 and 2025.
+{ .cp-note }
+
+## Best steals of all years
+
+The 10 best steals across all three seasons, ranked by gain. The 2026 numbers can still change.
+
+<figure class="cp-rank cp-rank--high cp-rank--wide">
+<ol>
+<li title="Chuba Hubbard, The Jerry-Go-Round, 2026: +176"><span class="cp-rank__n">1</span><span class="cp-rank__team">Chuba Hubbard, RB<small>The Jerry-Go-Round, 2026, pick 106</small></span><span class="cp-rank__bar"><i style="width:100.0%"></i><b>+176</b></span></li>
+<li title="Jaxon Smith-Njigba, #2 A-hole, 2025: +133"><span class="cp-rank__n">2</span><span class="cp-rank__team">Jaxon Smith-Njigba, WR<small>#2 A-hole, 2025, pick 28</small></span><span class="cp-rank__bar"><i style="width:76.0%"></i><b>+133</b></span></li>
+<li title="George Pickens, #2 A-hole, 2025: +102"><span class="cp-rank__n">3</span><span class="cp-rank__team">George Pickens, WR<small>#2 A-hole, 2025, pick 73</small></span><span class="cp-rank__bar"><i style="width:58.2%"></i><b>+102</b></span></li>
+<li title="Travis Etienne Jr, PJ 3000, 2025: +101"><span class="cp-rank__n">4</span><span class="cp-rank__team">Travis Etienne Jr, RB<small>PJ 3000, 2025, pick 76</small></span><span class="cp-rank__bar"><i style="width:57.5%"></i><b>+101</b></span></li>
+<li title="Javonte Williams, Your Chief Concern, 2025: +94"><span class="cp-rank__n">5</span><span class="cp-rank__team">Javonte Williams, RB<small>Your Chief Concern, 2025, pick 80</small></span><span class="cp-rank__bar"><i style="width:53.8%"></i><b>+94</b></span></li>
+<li title="Bucky Irving, The Pittsy Party, 2026: +92"><span class="cp-rank__n">6</span><span class="cp-rank__team">Bucky Irving, RB<small>The Pittsy Party, 2026, pick 54</small></span><span class="cp-rank__bar"><i style="width:52.6%"></i><b>+92</b></span></li>
+<li title="Christian Watson, #2 A-hole, 2026: +91"><span class="cp-rank__n">7</span><span class="cp-rank__team">Christian Watson, WR<small>#2 A-hole, 2026, pick 58</small></span><span class="cp-rank__bar"><i style="width:52.0%"></i><b>+91</b></span></li>
+<li title="Tony Pollard, Taylor Trash, 2026: +74"><span class="cp-rank__n">8</span><span class="cp-rank__team">Tony Pollard, RB<small>Taylor Trash, 2026, pick 69</small></span><span class="cp-rank__bar"><i style="width:42.3%"></i><b>+74</b></span></li>
+<li title="Lamar Jackson, Renema, 2024: +74"><span class="cp-rank__n">9</span><span class="cp-rank__team">Lamar Jackson, QB<small>Renema, 2024, pick 51</small></span><span class="cp-rank__bar"><i style="width:42.2%"></i><b>+74</b></span></li>
+<li title="Chase Brown, Now Here&#x27;s a Guy, 2024: +74"><span class="cp-rank__n">10</span><span class="cp-rank__team">Chase Brown, RB<small>Now Here&#x27;s a Guy, 2024, pick 94</small></span><span class="cp-rank__bar"><i style="width:42.1%"></i><b>+74</b></span></li>
+</ol>
+</figure>
+
+## Best pickups of all years
+
+The 10 best pickups across all three seasons, ranked by gain.
+
+<figure class="cp-rank cp-rank--pickup cp-rank--wide">
+<ol>
+<li title="Brock Bowers, Now Here&#x27;s a Guy, 2024: +90"><span class="cp-rank__n">1</span><span class="cp-rank__team">Brock Bowers, TE<small>Now Here&#x27;s a Guy, 2024, $1 bid</small></span><span class="cp-rank__bar"><i style="width:51.3%"></i><b>+90</b></span></li>
+<li title="Matthew Golden, Watson, We Have A Problem, 2026: +81"><span class="cp-rank__n">2</span><span class="cp-rank__team">Matthew Golden, WR<small>Watson, We Have A Problem, 2026, $32 bid</small></span><span class="cp-rank__bar"><i style="width:46.3%"></i><b>+81</b></span></li>
+<li title="Isaiah Likely, #2 A-hole, 2026: +72"><span class="cp-rank__n">3</span><span class="cp-rank__team">Isaiah Likely, TE<small>#2 A-hole, 2026, $150 bid</small></span><span class="cp-rank__bar"><i style="width:41.3%"></i><b>+72</b></span></li>
+<li title="Jaxon Smith-Njigba, PJ 3000, 2024: +70"><span class="cp-rank__n">4</span><span class="cp-rank__team">Jaxon Smith-Njigba, WR<small>PJ 3000, 2024, $3 bid</small></span><span class="cp-rank__bar"><i style="width:40.0%"></i><b>+70</b></span></li>
+<li title="Jayden Daniels, THE Mac Daddy, 2024: +69"><span class="cp-rank__n">5</span><span class="cp-rank__team">Jayden Daniels, QB<small>THE Mac Daddy, 2024, $11 bid</small></span><span class="cp-rank__bar"><i style="width:39.5%"></i><b>+69</b></span></li>
+<li title="Brock Purdy, Cincinnati Chuds, 2026: +59"><span class="cp-rank__n">6</span><span class="cp-rank__team">Brock Purdy, QB<small>Cincinnati Chuds, 2026, $3 bid</small></span><span class="cp-rank__bar"><i style="width:33.8%"></i><b>+59</b></span></li>
+<li title="Rico Dowdle, Renema, 2025: +59"><span class="cp-rank__n">7</span><span class="cp-rank__team">Rico Dowdle, RB<small>Renema, 2025, $201 bid</small></span><span class="cp-rank__bar"><i style="width:33.8%"></i><b>+59</b></span></li>
+<li title="Jonah Coleman, PJ 3000, 2026: +58"><span class="cp-rank__n">8</span><span class="cp-rank__team">Jonah Coleman, RB<small>PJ 3000, 2026, $57 bid</small></span><span class="cp-rank__bar"><i style="width:32.8%"></i><b>+58</b></span></li>
+<li title="Jameson Williams, The Jerry-Go-Round, 2025: +56"><span class="cp-rank__n">9</span><span class="cp-rank__team">Jameson Williams, WR<small>The Jerry-Go-Round, 2025, $1 bid</small></span><span class="cp-rank__bar"><i style="width:32.1%"></i><b>+56</b></span></li>
+<li title="Jared Goff, Taylor Trash, 2024: +56"><span class="cp-rank__n">10</span><span class="cp-rank__team">Jared Goff, QB<small>Taylor Trash, 2024, $0 bid</small></span><span class="cp-rank__bar"><i style="width:32.0%"></i><b>+56</b></span></li>
+</ol>
+</figure>
+
+## Draft steals by year
 
 === "2026"
 
@@ -54,7 +136,7 @@ The 10 best draft steals and 10 best waiver pickups of each season. They're rank
     | **9. De'Von Achane**<br><small>#2 A-hole, 276.1 points</small> | 22 | 21 | RB5 | +34 |
     | **10. David Montgomery**<br><small>The Jerry-Go-Round, 223.7 points</small> | 57 | 55 | RB14 | +32 |
 
-## Waiver pickups
+## Waiver pickups by year
 
 === "2026"
 
