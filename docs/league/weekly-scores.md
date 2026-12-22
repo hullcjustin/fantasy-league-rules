@@ -272,6 +272,10 @@ Scores for teams that had no game that week, using the lineup each team had set.
 
 | Week | Team | Points | Would it have changed the week? |
 |---|---|---:|---|
+| 14 | Watson, We Have A Problem | 160.4 | Yes: it beats the high, Taylor Trash's 153.3 |
+| 14 | #2 A-hole | 155.9 | Also beats 153.3, but Watson's 160.4 is higher |
+| 14 | Cincinnati Chuds | 114.3 | No: between the low (90.6) and the high (153.3) |
+| 14 | PJ 3000 | 95.4 | No: just above the low, Hallin Gibblets' 90.6 |
 | 15 | THE Mac Daddy | 138.8 | No: between the low (98.3) and the high (161.9) |
 | 15 | The Jerry-Go-Round | 130.9 | No: between the low and the high |
 
