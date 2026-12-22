@@ -22,7 +22,7 @@ honors:
 # The brackets. Add a score to each team as results come in, and set
 # "advances: true" on the team that moves on (in the Toilet Bowl, the loser).
 # Then put that team's name in the final.
-bracket_when: Week 15, December 15–21
+bracket_when: Week 15 results · Week 16 is December 22–28
 brackets:
   - name: The Playoffs
     style: gold
@@ -31,21 +31,27 @@ brackets:
       - - name: PJ 3000
           crest: PJ
           record: 22-4
+          score: "142.5"
+          advances: true
         - name: Cincinnati Chuds
           crest: CC
           record: 16-10
+          score: "127.3"
       - - name: Watson, We Have A Problem
           crest: W
           record: 14-12
+          score: "126.5"
         - name: Taylor Trash
           crest: TT
           record: 15-12
+          score: "161.9"
+          advances: true
     final_name: Championship
     final_week: Week 16
     final:
-      - name: PJ 3000 or Cincinnati Chuds
-      - name: Watson or Taylor Trash
-    note: Taylor Trash won the Week 14 play-in over THE Mac Daddy, 153.3 to 138.6.
+      - name: PJ 3000
+      - name: Taylor Trash
+    note: Taylor Trash won the Week 14 play-in over THE Mac Daddy, 153.3 to 138.6, then beat Watson in the semifinal.
   - name: The Toilet Bowl
     style: bowl
     rule: Lose and you keep going
@@ -53,20 +59,26 @@ brackets:
       - - name: The Pittsy Party
           crest: PP
           record: 12-16
+          score: "100.5"
+          advances: true
         - name: "#2 A-hole"
           crest: "#2"
           record: 6-20
+          score: "113.3"
       - - name: Now Here's a Guy
           crest: NG
           record: 12-16
+          score: "131.6"
         - name: Hallin Gibblets
           crest: HG
           record: 11-17
+          score: "98.3"
+          advances: true
     final_name: Toilet Bowl final
     final_week: Week 16
     final:
-      - name: "The Pittsy Party or #2 A-hole"
-      - name: Now Here's a Guy or Hallin Gibblets
+      - name: The Pittsy Party
+      - name: Hallin Gibblets
     note: The loser of the final is this year's Toilet Bowl loser.
 hide:
   - navigation
@@ -81,21 +93,21 @@ hide:
 
 | AFC | Record |
 |---|---:|
-| Taylor Trash | 15-12-0 |
-| Watson, We Have A Problem | 14-12-0 |
-| The Pittsy Party | 12-16-0 |
-| Hallin Gibblets | 11-17-0 |
-| #2 A-hole | 6-20-0 |
+| Taylor Trash | 16-12-0 |
+| Watson, We Have A Problem | 14-13-0 |
+| The Pittsy Party | 12-17-0 |
+| Hallin Gibblets | 11-18-0 |
+| #2 A-hole | 7-20-0 |
 
 | NFC | Record |
 |---|---:|
-| PJ 3000 | 22-4-0 |
-| Cincinnati Chuds | 16-10-0 |
+| PJ 3000 | 23-4-0 |
+| Cincinnati Chuds | 16-11-0 |
 | THE Mac Daddy | 15-12-0 |
-| Now Here's a Guy | 12-16-0 |
+| Now Here's a Guy | 13-16-0 |
 | The Jerry-Go-Round | 12-16-0 |
 
-As of December 16, 2026.
+As of December 22, 2026, after Week 15.
 { .cp-note }
 
 [Weekly highs and lows](league/weekly-scores.md){ .cp-more }

@@ -5,7 +5,7 @@ hide:
 
 # Weekly Highs & Lows
 
-The lowest and highest scoring team each week, by season. The 2026 season runs through Week 14 so far. Each season's lowest and highest scores are in bold.
+The lowest and highest scoring team each week, by season. The 2026 season runs through Week 15 so far. Each season's lowest and highest scores are in bold.
 
 ## All years combined
 
@@ -16,7 +16,7 @@ Total weekly highs and lows since 2024, ranked from most to fewest. Tied teams s
 <figcaption>Most weekly high scores</figcaption>
 <ol>
 <li title="2025: 6, 2024: 3"><span class="cp-rank__n">1</span><span class="cp-rank__team">Your Chief Concern</span><span class="cp-rank__bar"><i style="width:100.0%"></i><b>9</b></span></li>
-<li title="2026: 2, 2025: 3, 2024: 1"><span class="cp-rank__n">2</span><span class="cp-rank__team">Taylor Trash</span><span class="cp-rank__bar"><i style="width:66.7%"></i><b>6</b></span></li>
+<li title="2026: 3, 2025: 3, 2024: 1"><span class="cp-rank__n">2</span><span class="cp-rank__team">Taylor Trash</span><span class="cp-rank__bar"><i style="width:77.8%"></i><b>7</b></span></li>
 <li title="2026: 1, 2025: 3, 2024: 1"><span class="cp-rank__n">3</span><span class="cp-rank__team">#2 A-hole</span><span class="cp-rank__bar"><i style="width:55.6%"></i><b>5</b></span></li>
 <li title="2026: 3, 2025: 1, 2024: 1"><span class="cp-rank__n">3</span><span class="cp-rank__team">Cincinnati Chuds</span><span class="cp-rank__bar"><i style="width:55.6%"></i><b>5</b></span></li>
 <li title="2026: 0, 2025: 1, 2024: 4"><span class="cp-rank__n">3</span><span class="cp-rank__team">THE Mac Daddy</span><span class="cp-rank__bar"><i style="width:55.6%"></i><b>5</b></span></li>
@@ -34,8 +34,8 @@ Total weekly highs and lows since 2024, ranked from most to fewest. Tied teams s
 <ol>
 <li title="2026: 2, 2025: 3, 2024: 5"><span class="cp-rank__n">1</span><span class="cp-rank__team">Taylor Trash</span><span class="cp-rank__bar"><i style="width:100.0%"></i><b>10</b></span></li>
 <li title="2026: 2, 2025: 4, 2024: 2"><span class="cp-rank__n">2</span><span class="cp-rank__team">THE Mac Daddy</span><span class="cp-rank__bar"><i style="width:80.0%"></i><b>8</b></span></li>
-<li title="2026: 2, 2025: 1, 2024: 3"><span class="cp-rank__n">3</span><span class="cp-rank__team">#2 A-hole</span><span class="cp-rank__bar"><i style="width:60.0%"></i><b>6</b></span></li>
-<li title="2026: 2, 2025: 1, 2024: 3"><span class="cp-rank__n">3</span><span class="cp-rank__team">Hallin Gibblets</span><span class="cp-rank__bar"><i style="width:60.0%"></i><b>6</b></span></li>
+<li title="2026: 3, 2025: 1, 2024: 3"><span class="cp-rank__n">3</span><span class="cp-rank__team">Hallin Gibblets</span><span class="cp-rank__bar"><i style="width:70.0%"></i><b>7</b></span></li>
+<li title="2026: 2, 2025: 1, 2024: 3"><span class="cp-rank__n">4</span><span class="cp-rank__team">#2 A-hole</span><span class="cp-rank__bar"><i style="width:60.0%"></i><b>6</b></span></li>
 <li title="2026: 1, 2025: 3, 2024: 1"><span class="cp-rank__n">5</span><span class="cp-rank__team">Now Here&#x27;s a Guy</span><span class="cp-rank__bar"><i style="width:50.0%"></i><b>5</b></span></li>
 <li title="2026: 3, 2025: 0, 2024: 0"><span class="cp-rank__n">6</span><span class="cp-rank__team">The Jerry-Go-Round</span><span class="cp-rank__bar"><i style="width:30.0%"></i><b>3</b></span></li>
 <li title="2026: 0, 2025: 2, 2024: 0"><span class="cp-rank__n">7</span><span class="cp-rank__team">PJ 3000</span><span class="cp-rank__bar"><i style="width:20.0%"></i><b>2</b></span></li>
@@ -109,6 +109,7 @@ The 10 lowest scores by any team in a single week, across all three seasons. The
     | 12 | THE Mac Daddy | 108.9 |
     | 13 | **Watson, We Have A Problem** | **61.4** |
     | 14 | Hallin Gibblets | 90.6 |
+    | 15 | Hallin Gibblets | 98.3 |
 
 === "2025"
 
@@ -172,6 +173,7 @@ The 10 lowest scores by any team in a single week, across all three seasons. The
     | 12 | The Pittsy Party | 156.3 |
     | 13 | #2 A-hole | 159.1 |
     | 14 | Taylor Trash | 153.3 |
+    | 15 | Taylor Trash | 161.9 |
 
 === "2025"
 
@@ -223,11 +225,11 @@ How many times each team has had the week's lowest or highest score.
 
     | Team | Lows | Highs |
     |---|---:|---:|
+    | Hallin Gibblets | 3 | 1 |
     | The Jerry-Go-Round | 3 | 0 |
     | THE Mac Daddy | 2 | 0 |
     | #2 A-hole | 2 | 1 |
-    | Hallin Gibblets | 2 | 1 |
-    | Taylor Trash | 2 | 2 |
+    | Taylor Trash | 2 | 3 |
     | Now Here's a Guy | 1 | 1 |
     | The Pittsy Party | 1 | 2 |
     | Watson, We Have A Problem | 1 | 2 |
@@ -263,5 +265,17 @@ How many times each team has had the week's lowest or highest score.
     | Cincinnati Chuds | 0 | 1 |
     | PJ 3000 | 0 | 1 |
     | The Jerry-Go-Round | 0 | 2 |
+
+## Teams without a game
+
+Scores for teams that had no game that week, using the lineup each team had set. These don't count toward the weekly high or low.
+
+| Week | Team | Points | Would it have changed the week? |
+|---|---|---:|---|
+| 15 | THE Mac Daddy | 138.8 | No: between the low (98.3) and the high (161.9) |
+| 15 | The Jerry-Go-Round | 130.9 | No: between the low and the high |
+
+**If THE Mac Daddy had won the play-in:** as the 4 seed they would have faced Watson, We Have A Problem in the semifinal. Their 138.8 beats Watson's 126.5, so they would have won by 12.3 and played PJ 3000 for the title.
+{ .cp-note }
 
 Scores come from CBS Sports. Teams without a game don't count that week, so playoff weeks have fewer teams. Teams are shown under their current names.
