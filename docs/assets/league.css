@@ -247,11 +247,13 @@
   .md-main__inner { margin-top: .4rem; }
 
   .cp-banner--home .cp-banner__inner { padding: 1rem .8rem; }
-  .cp-banner__top { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
-  .cp-honor { padding: .5rem .8rem; }
-  .cp-honor__icon svg { width: 1.7rem; height: 1.7rem; }
-  .cp-honor h2 { font-size: .75rem; }
-  .cp-honor ul { font-size: .85rem; }
+  .cp-banner__top { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; }
+  .cp-honor { gap: 0; min-width: 0; padding: .35rem .5rem; border-left-width: .15rem; }
+  .cp-honor > div { min-width: 0; }
+  .cp-honor__icon { display: none; }
+  .cp-honor h2 { margin-bottom: .05rem; font-size: .58rem; }
+  .cp-honor ul { font-size: .62rem; line-height: 1.35; }
+  .cp-honor li { overflow: hidden; text-overflow: ellipsis; }
 
   /* Keep the bracket shape, but compact: games left, prize right */
   .cp-brackets { margin-bottom: 2rem; }
@@ -291,4 +293,12 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .cp-stage::before, .cp-stage::after { animation: none; transform: rotate(var(--to)); }
+}
+
+/* Narrow phones */
+@media (max-width: 24em) {
+  .cp-honor { padding: .35rem .4rem; }
+  .cp-honor ul { font-size: .56rem; }
+  .cp-honor b { margin-right: .1rem; }
+  .md-typeset .cp-final--solo h4 { font-size: .85rem; overflow-wrap: normal; }
 }
