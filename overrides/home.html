@@ -72,6 +72,17 @@
       <p>{{ b.rule }}</p>
       <p class="cp-stage__when">{{ page.meta.bracket_when }}</p>
     </header>
+    {% if b.finalists %}
+    <div class="cp-stage__tree cp-stage__tree--final">
+      <div class="cp-semi cp-semi--solo">
+        <ul class="cp-game">{{ team(b.finalists[0]) }}<li class="cp-game__vs" aria-hidden="true">vs</li>{{ team(b.finalists[1]) }}</ul>
+      </div>
+      <div class="cp-final cp-final--solo">
+        {% if b.style == "gold" %}{{ trophy() }}{% else %}{{ throne() }}{% endif %}
+        <h4>{{ b.final_name }}</h4>
+      </div>
+    </div>
+    {% else %}
     <div class="cp-stage__tree">
       {{ game(b.semis[0]) }}
       <div class="cp-final">
@@ -82,6 +93,7 @@
       </div>
       {{ game(b.semis[1]) }}
     </div>
+    {% endif %}
     <p class="cp-stage__note">{{ b.note }}</p>
   </article>
   {% endfor %}

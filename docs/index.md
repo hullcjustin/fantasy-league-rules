@@ -22,7 +22,9 @@ honors:
 # The brackets. Add a score to each team as results come in, and set
 # "advances: true" on the team that moves on (in the Toilet Bowl, the loser).
 # Then put that team's name in the final.
-bracket_when: Week 15 results · Week 16 is December 22–28
+# Once the final is set, list its two teams under "finalists" and the home
+# page shows only that game.
+bracket_when: Week 16, December 22–28
 brackets:
   - name: The Playoffs
     style: gold
@@ -51,7 +53,14 @@ brackets:
     final:
       - name: PJ 3000
       - name: Taylor Trash
-    note: Taylor Trash won the Week 14 play-in over THE Mac Daddy, 153.3 to 138.6, then beat Watson in the semifinal.
+    finalists:
+      - name: PJ 3000
+        crest: PJ
+        record: 23-4
+      - name: Taylor Trash
+        crest: TT
+        record: 16-12
+    note: "Semifinals: PJ 3000 beat Cincinnati Chuds 142.5 to 127.3, and Taylor Trash beat Watson 161.9 to 126.5."
   - name: The Toilet Bowl
     style: bowl
     rule: Lose and you keep going
@@ -79,7 +88,14 @@ brackets:
     final:
       - name: The Pittsy Party
       - name: Hallin Gibblets
-    note: The loser of the final is this year's Toilet Bowl loser.
+    finalists:
+      - name: The Pittsy Party
+        crest: PP
+        record: 12-17
+      - name: Hallin Gibblets
+        crest: HG
+        record: 11-18
+    note: The loser of this game is this year's Toilet Bowl loser.
 hide:
   - navigation
   - toc
