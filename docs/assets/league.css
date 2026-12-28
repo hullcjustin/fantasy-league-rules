@@ -302,3 +302,17 @@
   .cp-honor b { margin-right: .1rem; }
   .md-typeset .cp-final--solo h4 { font-size: .85rem; overflow-wrap: normal; }
 }
+
+/* Championship Watch */
+.cp-rank--watch { --bar: #8a96a3; }
+.cp-rank--watch .cp-rank__n { display: none; }
+.md-typeset .cp-rank--watch ol > li { grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); }
+.cp-rank--watch li.cp-over i { background: #1c7ed6; }
+.cp-rank--watch li.cp-tie i { background: #d9a50a; }
+.md-typeset .cp-key { display: inline-flex; align-items: center; gap: .3em; font-weight: 700; white-space: nowrap; }
+.md-typeset .cp-key::before { content: ""; width: .8em; height: .8em; border-radius: 2px; background: #8a96a3; }
+.md-typeset .cp-key--over::before { background: #1c7ed6; }
+.md-typeset .cp-key--tie::before { background: #d9a50a; }
+@media (max-width: 44.9375em) {
+  .md-typeset .cp-rank--watch ol > li { grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); }
+}
