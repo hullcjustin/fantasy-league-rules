@@ -8,6 +8,8 @@ honors:
   - title: League champions
     style: gold
     teams:
+      - name: Taylor Trash
+        year: 2026
       - name: Your Chief Concern
         year: 2025
       - name: Cincinnati Chuds
@@ -15,6 +17,8 @@ honors:
   - title: Toilet Bowl losers
     style: bowl
     teams:
+      - name: Hallin Gibblets
+        year: 2026
       - name: THE Mac Daddy
         year: 2025
       - name: The Jerry-Go-Round
@@ -24,7 +28,7 @@ honors:
 # Then put that team's name in the final.
 # Once the final is set, list its two teams under "finalists" and the home
 # page shows only that game.
-bracket_when: Week 16, December 22–28
+bracket_when: Final · Week 16
 brackets:
   - name: The Playoffs
     style: gold
@@ -54,13 +58,16 @@ brackets:
       - name: PJ 3000
       - name: Taylor Trash
     finalists:
-      - name: PJ 3000
-        crest: PJ
-        record: 23-4
       - name: Taylor Trash
         crest: TT
-        record: 16-12
-    note: "Semifinals: PJ 3000 beat Cincinnati Chuds 142.5 to 127.3, and Taylor Trash beat Watson 161.9 to 126.5."
+        record: 17-12
+        score: "125.7"
+        advances: true
+      - name: PJ 3000
+        crest: PJ
+        record: 23-5
+        score: "124.7"
+    note: "Taylor Trash are the 2026 champions! The Lions defense scored exactly the 10 points they needed on Monday night."
   - name: The Toilet Bowl
     style: bowl
     rule: Lose and you keep going
@@ -89,13 +96,16 @@ brackets:
       - name: The Pittsy Party
       - name: Hallin Gibblets
     finalists:
-      - name: The Pittsy Party
-        crest: PP
-        record: 12-17
       - name: Hallin Gibblets
         crest: HG
-        record: 11-18
-    note: The loser of this game is this year's Toilet Bowl loser.
+        record: 11-19
+        score: "98.5"
+        advances: true
+      - name: The Pittsy Party
+        crest: PP
+        record: 13-17
+        score: "129.3"
+    note: Hallin Gibblets are the 2026 Toilet Bowl loser.
 hide:
   - navigation
   - toc
@@ -109,21 +119,21 @@ hide:
 
 | AFC | Record |
 |---|---:|
-| Taylor Trash | 16-12-0 |
+| Taylor Trash | 17-12-0 |
 | Watson, We Have A Problem | 14-13-0 |
-| The Pittsy Party | 12-17-0 |
-| Hallin Gibblets | 11-18-0 |
+| The Pittsy Party | 13-17-0 |
+| Hallin Gibblets | 11-19-0 |
 | #2 A-hole | 7-20-0 |
 
 | NFC | Record |
 |---|---:|
-| PJ 3000 | 23-4-0 |
+| PJ 3000 | 23-5-0 |
 | Cincinnati Chuds | 16-11-0 |
 | THE Mac Daddy | 15-12-0 |
 | Now Here's a Guy | 13-16-0 |
 | The Jerry-Go-Round | 12-16-0 |
 
-As of December 22, 2026, after Week 15.
+Final 2026 standings.
 { .cp-note }
 
 [Weekly highs and lows](league/weekly-scores.md){ .cp-more }

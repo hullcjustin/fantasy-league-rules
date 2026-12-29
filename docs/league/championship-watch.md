@@ -5,24 +5,39 @@ hide:
 
 # Championship Watch
 
-The 2026 title comes down to one defense on Monday night. Everyone else is done playing.
+## Final: Taylor Trash wins the 2026 title
 
 <div class="cp-watch" markdown>
 
-| | Points | Left to play |
+| | Points | |
 |---|---:|---|
-| **PJ 3000** (Patrick) | **124.7** | Nobody. Final. |
-| **Taylor Trash** (Garrison) | **115.7** | Lions defense, Monday vs. the Giants |
+| **Taylor Trash** (Garrison) | **125.7** | :material-trophy: Champions |
+| **PJ 3000** (Patrick) | **124.7** | Runner-up |
 
 </div>
 
-**Taylor Trash needs 10 or more from the Lions defense.** Defense points in this league always come in whole numbers, so:
+**The Lions defense scored exactly 10, the fewest points that could win it.** Detroit beat the Giants 17 to 10 on Monday night, and the defense scored:
+
+| Lions defense, Week 16 | Points |
+|---|---:|
+| 10 points allowed (7–13) | 6 |
+| 256 yards allowed (250–299) | 2 |
+| 2 sacks | 2 |
+| **Total** | **10** |
+
+It was that close the other way too. If the Giants had gained 44 more yards (300 or more) or scored 4 more points (14 or more), the defense would have scored 8 and PJ 3000 would have won the title. Taylor Trash won by **1.0 point**.
+
+## Before the game
+
+The rest of this page was written before Monday's game, when PJ 3000 was finished at 124.7 and Taylor Trash had 115.7 with only the Lions defense left.
+
+**Taylor Trash needed 10 or more from the Lions defense.** Defense points in this league always come in whole numbers, so:
 
 - **10 or more:** Taylor Trash wins the title.
-- **Exactly 9:** a 124.7 tie. Playoff ties go to the team with more total yards. As of now, PJ 3000's starters have 652 yards and Taylor Trash's have 639, so PJ 3000 would likely win a tie.
+- **Exactly 9:** a 124.7 tie. Playoff ties go to the team with more total yards. PJ 3000's starters had 652 yards and Taylor Trash's had 639, so PJ 3000 would likely have won a tie.
 - **8 or fewer:** PJ 3000 wins the title.
 
-So the question is: **how often do the Giants hold an opposing defense to 9 or fewer?**
+So the question was: **how often do the Giants hold an opposing defense to 9 or fewer?**
 
 ## Defenses against the Giants this season
 
@@ -98,9 +113,9 @@ What the Lions defense has scored each week. It's the other half of the question
 | Average | 10.4 | 10.1 |
 | Middle game (median) | 9 | 9 |
 
-**Based on the Giants' scoring history, they keep the Lions to 9 or fewer about 57% of the time,** which would most likely give PJ 3000 the title. The Lions' own season points to the same split. The two records agree almost exactly: about 4 in 10 for Taylor Trash, about 6 in 10 for PJ 3000.
+**Based on the Giants' scoring history, they kept opposing defenses to 9 or fewer about 57% of the time,** which pointed to PJ 3000. The Lions' own season points to the same split. The two records agree almost exactly: about 4 in 10 for Taylor Trash, about 6 in 10 for PJ 3000.
 
-Things that push the other way:
+Things that pointed the other way, and turned out right:
 
 - **The game is in Detroit.** The Lions are favored by 6.5, and CBS projects the Lions defense for 12.1 points. CBS's live odds make Taylor Trash a 60% favorite.
 - **The Giants score a lot.** They put up 21 or more in 9 of 14 games, which leaves a defense 2 points or fewer for points allowed. Four of the six big games came when a defense held them under 20. The other two (Cardinals and Saints) came from 4 or more sacks and 3 or more takeaways.
@@ -108,5 +123,5 @@ Things that push the other way:
 - **Small sample.** 14 games is not much, and one turnover or touchdown changes everything.
 { .cp-note }
 
-Stats come from CBS Sports game logs, run through this league's defense scoring, and match CBS's own point totals for every game. This page will be updated with the final result.
+Stats come from CBS Sports game logs, run through this league's defense scoring, and match CBS's own point totals for every game. The Week 16 result is from CBS Sports.
 { .cp-note }
