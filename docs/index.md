@@ -3,25 +3,26 @@ template: home.html
 title: Home
 hero_kicker: Welcome to the official rulebook
 hero_title: Contenders & Pretenders
-# Past winners and losers, shown in the banner. "year" is optional.
+# Past winners and losers (managers' first names), shown in the banner.
+# "year" is optional. First names only: the site is public.
 honors:
   - title: League champions
     style: gold
     teams:
-      - name: Taylor Trash
+      - name: Garrison
         year: 2026
-      - name: Your Chief Concern
+      - name: Alex
         year: 2025
-      - name: Cincinnati Chuds
+      - name: Jonah
         year: 2024
   - title: Toilet Bowl losers
     style: bowl
     teams:
-      - name: Hallin Gibblets
+      - name: Mason
         year: 2026
-      - name: THE Mac Daddy
+      - name: Zack
         year: 2025
-      - name: The Jerry-Go-Round
+      - name: David A.
         year: 2024
 # The brackets. Add a score to each team as results come in, and set
 # "advances: true" on the team that moves on (in the Toilet Bowl, the loser).
